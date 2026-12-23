@@ -3,6 +3,10 @@ rem Delayed expansion stays off: it eats any ! in paths or args. So no !var! her
 rem sits outside ( ) blocks, where %errorlevel% is read after the command, not when the block is parsed.
 setlocal DisableDelayedExpansion
 
+rem Hooks run in the person's project. Without this, cmd looks there before PATH for powershell, certutil, tasklist,
+rem findstr and ping below, and so would whatever the runtime starts by name.
+set "NoDefaultCurrentDirectoryInExePath=1"
+
 set "DIR=%~dp0"
 rem This file, for :fetch_in_background (inside a called label %~f0 names the label, not the file).
 set "ZEST_LAUNCHER=%~f0"
