@@ -1,5 +1,5 @@
 ---
-description: Resume tracking the current folder
+description: Track the current folder again in every agent on this computer
 ---
 
 ```bash

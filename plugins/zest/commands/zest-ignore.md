@@ -1,5 +1,5 @@
 ---
-description: Stop tracking the current folder
+description: Stop tracking the current folder in every agent, and delete its sessions from Zest within about an hour
 ---
 
 ```bash

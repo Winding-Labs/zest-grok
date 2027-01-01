@@ -35,8 +35,8 @@ the same privacy pipeline every Zest plugin uses.
 | `/zest-disable` | Disable remote sync (keep capturing locally only) |
 | `/zest-workspace` | View or switch workspace |
 | `/zest-privacy` | View or configure privacy redaction |
-| `/zest-ignore` | Stop tracking the current folder |
-| `/zest-unignore` | Resume tracking the current folder |
+| `/zest-ignore` | Stop tracking the current folder in every agent on this computer, and delete the sessions Zest has from it within about an hour, for good |
+| `/zest-unignore` | Track the current folder again in every agent on this computer; within the hour, its sessions are kept |
 
 ## Runtime
 

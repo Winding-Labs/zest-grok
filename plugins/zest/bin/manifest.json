@@ -1,36 +1,36 @@
 {
-  "version": "2.0.6",
+  "version": "2.0.7",
   "repo": "Winding-Labs/zest-grok",
   "assets": {
     "darwin-arm64": {
-      "compressed_size": 40244609,
+      "compressed_size": 40248776,
       "file": "zest-grok-darwin-arm64.gz",
-      "sha256": "3d0f75a5c7f5d1d8fb142926d96b804cb2c5c83e224881b17e6e3a1d671b3396",
-      "size": 90167298
+      "sha256": "29c55a1568a7154ba2f9a9764b998be955ccce0921d483f8aa752e74939ed8b6",
+      "size": 90183810
     },
     "darwin-x64": {
-      "compressed_size": 43374199,
+      "compressed_size": 43377535,
       "file": "zest-grok-darwin-x64.gz",
-      "sha256": "bd16662fb40ad4e5cac7c01c5e7d115327225da44d3d237f264b32f24cda6ea2",
-      "size": 99250480
+      "sha256": "9c195571fbc886e854bf0d9229769b0b4c825a9b33a532c9bdd168d20f3a478d",
+      "size": 99266864
     },
     "linux-arm64": {
-      "compressed_size": 50927124,
+      "compressed_size": 50930929,
       "file": "zest-grok-linux-arm64.gz",
-      "sha256": "27cde7879df84b6207939927e19d4e879acf04685be1eaca4aca79f86448dc44",
+      "sha256": "ec7c12286849ecbaaa4de16873b52bdbfedb9d97d8c8a76554cc3500e2325a7c",
       "size": 110283768
     },
     "linux-x64": {
-      "compressed_size": 51208176,
+      "compressed_size": 51212226,
       "file": "zest-grok-linux-x64.gz",
-      "sha256": "8a91d14c7870b11563594ba5002d907cfe19f9c733d33536c23cc8d44ae6b59d",
-      "size": 110217392
+      "sha256": "99e208f9729d9824353c84d0aa29f9f45f8b9e8e54a4294038dce4320084ed3d",
+      "size": 110229680
     },
     "win-x64": {
-      "compressed_size": 54460269,
+      "compressed_size": 54464251,
       "file": "zest-grok-win-x64.exe.zip",
-      "sha256": "f3362569ba31c89e257c6373a9399adb7ee9bcc969bbe824a56bf6573c7bc6dd",
-      "size": 116377600
+      "sha256": "11678adc3c8a339bdfd406a4115528c5bf4368fd93b7c2b3a8586fc71d7ed7e6",
+      "size": 116390400
     }
   }
 }
